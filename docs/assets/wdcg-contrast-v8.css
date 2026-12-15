@@ -1,0 +1,60 @@
+/* We Do Care Global — Premium Contrast & Typography v8
+   Site-wide readability correction: explicit foregrounds for every surface family. */
+:root{
+  --text:#f7fbff!important;
+  --muted:#d0e0e9!important;
+  --dim:#b4c8d5!important;
+  --line:rgba(163,220,235,.34)!important;
+  --line-soft:rgba(163,220,235,.22)!important;
+  --on-bone:#102331!important;
+  --on-bone-muted:#385365!important;
+}
+body{color:#f7fbff!important;font-family:Manrope,"Segoe UI",Arial,sans-serif!important;font-size:16px!important;line-height:1.68!important}
+body :where(p,li,dd,dt,small,label,figcaption,blockquote,.muted,.dim,.lede,.lead,.description,.summary,.meta,.caption,.note,.subtle,.supporting,.helper){color:#d0e0e9!important}
+body :where(h1,h2,h3,h4,h5,h6,strong,b,th){color:#f7fbff!important}
+body :where(code,pre,kbd,samp){color:#e9f8ff!important}
+body :where(a:not(.btn):not(.btn-primary):not(.btn-bone)){color:#9cecf4}
+body :where(a:not(.btn):not(.btn-primary):not(.btn-bone)):hover{color:#d5fbff}
+body :where(.label,.eyebrow,.kicker,.mono-label,.section-label){color:#9cecf4!important}
+body :where(.tag,.badge,.chip,.pill,.status,.state){color:#e7f5fb!important;background-color:rgba(13,39,55,.92)!important;border-color:rgba(143,222,237,.48)!important}
+body :where(.tag-live,.status-live){color:#a5f0c9!important}
+body :where(.tag-warn,.status-warn){color:#ffe0a6!important}
+body :where(.card,.panel,.stage,.trace,.status-strip,.status-cell,.compare>div,.map-sys,.chooser-out,.progression>div,.evidence-grid>a,.page-head,.page-sections,.hero-facts>div){
+  color:#f1f8fc!important;
+}
+body :where(.card,.panel,.stage,.trace,.status-strip,.status-cell,.compare>div,.map-sys,.chooser-out,.progression>div,.evidence-grid>a) :where(p,li,small,.muted,.dim,.lede,.lead,.meta,.caption,.note,.description,.summary){
+  color:#c9dce6!important;
+}
+body :where(.card,.panel,.stage,.trace,.status-strip,.status-cell,.compare>div,.map-sys,.chooser-out,.progression>div,.evidence-grid>a) :where(h1,h2,h3,h4,h5,h6,strong,b,th){color:#f7fbff!important}
+body :where(.band-bone,.surface-light,.panel-light,.card-light,.bg-light){
+  color:#102331!important;
+  background-color:#edf5f8!important;
+}
+body :where(.band-bone,.surface-light,.panel-light,.card-light,.bg-light) :where(h1,h2,h3,h4,h5,h6,strong,b,th){color:#102331!important}
+body :where(.band-bone,.surface-light,.panel-light,.card-light,.bg-light) :where(p,li,dd,dt,small,label,figcaption,blockquote,.muted,.dim,.lede,.lead,.description,.summary,.meta,.caption,.note,.subtle,.supporting,.helper){color:#385365!important}
+body :where(.band-bone,.surface-light,.panel-light,.card-light,.bg-light) a:not(.btn):not(.btn-primary){color:#075c78!important}
+body :where(.band-bone,.surface-light,.panel-light,.card-light,.bg-light) a:not(.btn):not(.btn-primary):hover{color:#063e56!important}
+body .band-bone :where(.card,.panel,.stage,.trace,.status-strip,.status-cell,.compare>div,.map-sys,.evidence-grid>a){
+  color:#102331!important;background:rgba(255,255,255,.94)!important;border-color:#b5cbd5!important;
+}
+body .band-bone :where(.card,.panel,.stage,.trace,.status-strip,.status-cell,.compare>div,.map-sys,.evidence-grid>a) :where(h1,h2,h3,h4,h5,h6,strong,b){color:#102331!important}
+body .band-bone :where(.card,.panel,.stage,.trace,.status-strip,.status-cell,.compare>div,.map-sys,.evidence-grid>a) :where(p,li,small,.muted,.dim,.lede,.lead,.meta,.caption,.note){color:#385365!important}
+body :where(.data-table,table) :where(td){color:#d9e8ef!important}
+body :where(.data-table,table) :where(th){color:#a9f0f5!important}
+body :where(input,select,textarea){color:#f7fbff!important;background:#071b29!important;border:1px solid #6e9bad!important}
+body :where(input,select,textarea)::placeholder{color:#b4c8d5!important;opacity:1}
+body :where(input,select,textarea):focus{outline:2px solid #9cecf4!important;outline-offset:2px}
+body :where(.btn,.btn:not(.btn-primary)){color:#f4fbff!important}
+body .btn-primary{color:#071923!important;background:linear-gradient(115deg,#c8f8f8,#7de3ef 60%,#e8d5a7)!important}
+body .btn-bone{color:#102331!important;background:#edf5f8!important}
+body .foot :where(p,li,small,.muted,.dim,a){color:#cbdde6!important}
+body .foot a:hover{color:#a9f1f5!important}
+body :where(.page-head,.hero) :where(p,.muted,.dim,.lede,.lead){color:#d0e0e9!important}
+body :where(.page-head,.hero) :where(h1,h2,h3,strong,b){color:#f8fcff!important}
+body :where(.page-head,.hero) .label{color:#a4f0f4!important}
+body :where(.film-bar,.film-tag,.film-caption){color:#f7fbff!important}
+body :where(.film-bar,.film-tag,.film-caption) :where(p,small,span){color:#e3f2f7!important}
+body :where(.disabled,[aria-disabled="true"]){color:#b8cbd5!important;opacity:1!important}
+body :where(.dim,.text-dim,.text-muted,.muted-text){opacity:1!important}
+body :where(p,li,dd,dt,small,label,button,a,td,th){text-shadow:none}
+@media(max-width:760px){body{font-size:16px!important}body :where(p,li,.muted,.dim,.lede,.lead){line-height:1.72!important}}

@@ -12,9 +12,9 @@
         "Audit",
         "Control"
       ],
-      "icon": "\ud83d\udee1",
-      "demo": "https://WeDoCareGlobal.github.io/agentguard-next/",
-      "github": "https://github.com/WeDoCareGlobal/agentguard-next",
+      "icon": "🛡",
+      "demo": "https://wedocare-global.com/agentguard.html",
+      "github": "https://github.com/WeDoCareGlobal/AgentGuard-Production",
       "dois": [
         "10.5281/zenodo.23174494",
         "10.5281/zenodo.23108383",
@@ -35,9 +35,9 @@
         "Verify",
         "Approve"
       ],
-      "icon": "\u25eb",
-      "demo": "https://WeDoCareGlobal.github.io/FoundationCentar-Next/",
-      "github": "https://github.com/WeDoCareGlobal/FoundationCentar-Next",
+      "icon": "◫",
+      "demo": "https://wedocare-global.com/foundationcentar.html",
+      "github": "https://github.com/WeDoCareGlobal/FoundationCentar-Production",
       "dois": [
         "10.5281/zenodo.23174502",
         "10.5281/zenodo.23073887"
@@ -56,9 +56,9 @@
         "Evidence",
         "Proof"
       ],
-      "icon": "\u2315",
-      "demo": "https://WeDoCareGlobal.github.io/enterprise-hybrid-rag-next/",
-      "github": "https://github.com/WeDoCareGlobal/enterprise-hybrid-rag-next",
+      "icon": "⌕",
+      "demo": "https://wedocare-global.com/enterprise-hybrid-rag.html",
+      "github": "https://github.com/WeDoCareGlobal/Enterprise-Hybrid-Rag-Production",
       "dois": [
         "10.5281/zenodo.23174497",
         "10.5281/zenodo.22945802",
@@ -78,9 +78,9 @@
         "Verification",
         "Reporting"
       ],
-      "icon": "\u25a5",
-      "demo": "https://WeDoCareGlobal.github.io/agent-eval-next/",
-      "github": "https://github.com/WeDoCareGlobal/agent-eval-next",
+      "icon": "▥",
+      "demo": "https://wedocare-global.com/agent-eval.html",
+      "github": "https://github.com/WeDoCareGlobal/AgentEval-Production",
       "dois": [
         "10.5281/zenodo.23174495",
         "10.5281/zenodo.23108384",
@@ -101,9 +101,9 @@
         "Execution",
         "Verification"
       ],
-      "icon": "\ud83d\udd10",
-      "demo": "https://WeDoCareGlobal.github.io/AgentVault-Next/",
-      "github": "https://github.com/WeDoCareGlobal/AgentVault-Next",
+      "icon": "🔐",
+      "demo": "https://wedocare-global.com/agentvault.html",
+      "github": "https://github.com/WeDoCareGlobal/AgentVault-Production",
       "dois": [
         "10.5281/zenodo.23174499",
         "10.5281/zenodo.23174505",
@@ -124,9 +124,9 @@
         "Evidence",
         "Compliance"
       ],
-      "icon": "\u2695",
-      "demo": "https://WeDoCareGlobal.github.io/Pharma-Intelligence-Os-Next/",
-      "github": "https://github.com/WeDoCareGlobal/Pharma-Intelligence-Os-Next",
+      "icon": "⚕",
+      "demo": "https://wedocare-global.com/pharma-intelligence-os.html",
+      "github": "https://github.com/WeDoCareGlobal/Pharma-Intelligence-Os-Production",
       "dois": [
         "10.5281/zenodo.23174501",
         "10.5281/zenodo.23174507",
